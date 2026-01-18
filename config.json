@@ -1,0 +1,19 @@
+{
+    "upstream_repo": "THIS_IS_A_DEMO",
+    "issue_api_url": "https://api.github.com/repos/{REPO_NAME}/issues",
+    "local_project_path": "YOUR_PATH",
+    "api_key": "DEMO_API_KEY",
+    "provider": "YOUR_MODEL_PROVIDER",
+    "model_name": "YOUR_MODEL",
+    "detection_type": "DEMO",
+    "max_context_chars": 99999,
+    "fallback_model": "", 
+    "ignore_patterns": [
+        "IGNORE_THIS"
+    ],
+    "target_extensions": [
+        ".DEMO"
+    ],
+    "system_prompt": "You are a senior code auditor. Your job is to compare an upstream GitHub issue with a local codebase to determine if the issue is UNRESOLVED or MISSING in the local code.\n\nRespond with ONLY 'true' if the issue is unresolved/missing in the local code.\nRespond with ONLY 'false' if the feature is already implemented or the bug is already fixed/not present.\n\nDo not provide explanations.",
+    "output_file": "REPLACE_THIS.json"
+}
